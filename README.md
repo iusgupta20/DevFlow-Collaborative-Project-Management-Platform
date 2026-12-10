@@ -27,3 +27,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md), choose an open issue, wait for assignme
 
 ## Project status
 This repository contains the initial working foundation. Features are intentionally divided into GitHub issues for student implementation.
+
+## Docker
+
+For instructions on building and running the frontend and API containers, see the [Docker Guide](docs/docker.md).
